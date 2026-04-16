@@ -4,11 +4,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Tailwind Gallery</title>
     <script src="app.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <title>Js vars</title>
 </head>
 
-<body>
+<body class="w-full h-full">
+
+    <!-- Container for the Gallery -->
+    <div class="container mx-auto py-[75px] w-[1140px]">
+        <h1 class="relative mb-[45px] font-oswald text-[44px] uppercase text-[#424242]">Gallery</h1>
+
+        <div class="gallery-wrap flex w-full h-[70vh]">
+            <div class="item flex-1 h-full bg-center bg-cover bg-no-repeat transition-all duration-800 ease-out hover:flex-[7]"
+                style="background-image: url('https://i.pinimg.com/736x/ce/63/a4/ce63a40313cddbd786310bd8cc887526.jpg');">
+            </div>
+            <div class="item flex-1 h-full bg-center bg-cover bg-no-repeat transition-all duration-800 ease-out hover:flex-[7]"
+                style="background-image: url('https://i.pinimg.com/736x/32/85/8a/32858a4fb974d8a9b2817ba9605685ed.jpg');">
+            </div>
+            <div class="item flex-1 h-full bg-center bg-cover bg-no-repeat transition-all duration-800 ease-out hover:flex-[7]"
+                style="background-image: url('https://i.pinimg.com/736x/dd/d8/bd/ddd8bdc3249a2fd08f88da87cbba8da7.jpg');">
+            </div>
+            <div class="item flex-1 h-full bg-center bg-cover bg-no-repeat transition-all duration-800 ease-out hover:flex-[7]"
+                style="background-image: url('https://i.pinimg.com/1200x/22/dc/22/22dc2289809247ee5f79163b56fa7419.jpg');">
+            </div>
+            <div class="item flex-1 h-full bg-center bg-cover bg-no-repeat transition-all duration-800 ease-out hover:flex-[7]"
+                style="background-image: url('https://i.pinimg.com/1200x/3d/9c/27/3d9c272351447c381cff669259f23beb.jpg');">
+            </div>
+        </div>
+    </div>
 
 </body>
 
